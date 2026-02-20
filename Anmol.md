@@ -7,7 +7,7 @@
 
 ```
 
-gcloud compute instances create multi-nic-vm --zone=europe-west4-c --machine-type=e2-medium --network-interface=network=my-vpc1,subnet=subnet-a --network-interface=network=my-vpc2,subnet=subnet-b
+gcloud compute instances create multi-nic-vm --zone=[Your Zone] --machine-type=e2-medium --network-interface=network=my-vpc1,subnet=subnet-a --network-interface=network=my-vpc2,subnet=subnet-b
 
 ```
 
